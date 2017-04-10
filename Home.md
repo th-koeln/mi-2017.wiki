@@ -11,25 +11,18 @@ Entwicklungsplanungen der Hochschule; Stellung des Fachs/Studiengangs im Kontext
 ## Gespräch mit den Programmverantwortlichen
 - Uhrzeit: 9:30 - 11:00 Uhr 
 - Ort: Kienbaum Saal, 1.122, Campus Gummersbach
-- Studienziele; Curriculum; Studien- verlauf; Lehr- und Forschungsinhalte sowie Methoden; Beratung und Betreuung der Studierenden; Prüfungsorganisation; Studienerfolg; Arbeitsmarktrelevanz
-Beteiligte Personengruppen: Gespräch mit den Programmverantwortlichen, Pro- grammverantwortliche, Leitungsebene der Fakultät/des Fachbereiches
-Datum: 25. April 2017 
+- Beteiligte: Programmverantwortliche, Leitungsebene der Fakultät/des Fachbereiches
 
+### Inhalte:
+Studienziele; Curriculum; Studien- verlauf; Lehr- und Forschungsinhalte sowie Methoden; Beratung und Betreuung der Studierenden; Prüfungsorganisation; Studienerfolg; Arbeitsmarktrelevanz
 
-09.30 – 11:00 Uhr
-Gespräch mit den Programmverantwortlichen – Studienziele; Curriculum; Studienverlauf; Lehr- und Forschungsinhalte sowie Methoden; Beratung und Betreuung der Studierenden; Prüfungsorganisation; Studienerfolg; Arbeitsmarktrelevanz
+## Gespräch mit Studierenden
+- Uhrzeit: 11.15 – 12.15 Uhr 
+- Ort: Kienbaum Saal, 1.122, Campus Gummersbach
+- Beteiligte: Studierende aller zu begutachtenden Studiengänge, Studierende in unterschiedlichen Studienphasen, Fachschaft, ggf. Absolventen
 
-------------------------------------------------------
-
-Fachschaft
-Campus Gummersbach
-Steinmüllerallee 1
-51643 Gummersbach
-
-Gespräch mit Studierenden, Studierende aller zu begutachtenden Studiengänge, Studierende in unterschiedlichen Studienphasen, Fachschaft, ggf. Absolventen
-
-11.15 – 12.15 Uhr
-Gespräch mit Studierenden – Studienziele und Studienprogramm; Studieninhalte, Studienorganisation und -verlauf; Prüfungen; Beratung und Betreuung der Studierenden; Arbeitsbedingungen; Auslandsstudium
+### Inhalte:
+Studienziele und Studienprogramm; Studieninhalte, Studienorganisation und -verlauf; Prüfungen; Beratung und Betreuung der Studierenden; Arbeitsbedingungen; Auslandsstudium
 
 ------------------------------------------------------
 
