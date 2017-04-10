@@ -1,6 +1,6 @@
 # Zeitplan Begehung durch die Gutachter Kommission // 25. April 2017
 
-## 1.Auftaktgespräch mit den Programmverantwortlichen
+## 1. Auftaktgespräch mit den Programmverantwortlichen
 - Uhrzeit: 8:30 - 9:15 Uhr 
 - Ort: Kienbaum Saal, 1.122, Campus Gummersbach
 - Beteiligte: Hochschulleitung, Programmverantwortliche, Verantwortliche im QM-Bereich, Verantwortliche für übergeordnete Fragestellung (z.B. Auslandsbeauftragte, Rechtsamt)
