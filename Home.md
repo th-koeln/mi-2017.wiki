@@ -39,5 +39,5 @@ Curriculum; Studienverlauf; Lehrinhalte und Methoden; Beratung und Betreuung der
 ## 6. Abschlussbesprechung (intern)
 - Uhrzeit: 15:30 – 16:30 Uhr
 
-##7. Abschlussgespräch mit der Hochschule
+## 7. Abschlussgespräch mit der Hochschule
 - Uhrzeit: 16:30 – 17:00 Uhr
