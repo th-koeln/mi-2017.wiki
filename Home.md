@@ -33,4 +33,11 @@ Studienziele und Studienprogramm; Studieninhalte, Studienorganisation und -verla
 Curriculum; Studienverlauf; Lehrinhalte und Methoden; Beratung und Betreuung der Studierenden; Fortbildung der Lehrenden
 
 
+## 5. Begehung der Institution
+- Uhrzeit: 14.30 – 15.30 Uhr
 
+## 6. Abschlussbesprechung (intern)
+- Uhrzeit: 15:30 – 16:30 Uhr
+
+##7. Abschlussgespräch mit der Hochschule
+- Uhrzeit: 16:30 – 17:00 Uhr
